@@ -1,0 +1,6 @@
+id,path,source_type,doc_type,tags,fields_to_extract,expected_output
+T001,aadharfront_images/sample1.jpg,local,aadhar_card,"clear,high_quality","name,aadhaar_number,dob,gender,address","{""name"": ""Rajesh Kumar"", ""aadhaar_number"": ""1234 5678 9012"", ""dob"": ""15/08/1985"", ""gender"": ""Male"", ""address"": ""123 Main Street, Mumbai, Maharashtra""}"
+T002,pan_images/sample2.jpg,local,pan_card,"blurry,low_quality","name,pan_number,father_name,dob","{""name"": ""Priya Sharma"", ""pan_number"": ""ABCDE1234F"", ""father_name"": ""Vijay Sharma"", ""dob"": ""22/03/1990""}"
+T003,passportfront_images/sample3.jpg,local,passport,"clear,rotated","name,passport_number,dob,gender,nationality,place_of_birth,date_of_issue,date_of_expiry","{""name"": ""Amit Patel"", ""passport_number"": ""K1234567"", ""dob"": ""10/12/1988"", ""gender"": ""M"", ""nationality"": ""Indian"", ""place_of_birth"": ""Delhi"", ""date_of_issue"": ""01/01/2020"", ""date_of_expiry"": ""01/01/2030""}"
+T004,aadharback_images/sample4.jpg,local,aadhar_card,"clear,well_lit","address","{""address"": ""456 Park Avenue, Bangalore, Karnataka 560001""}"
+T005,passportback_images/sample5.jpg,local,passport,"challenging,partially_visible","address","{""address"": ""789 Lake Road, Hyderabad, Telangana 500032""}"

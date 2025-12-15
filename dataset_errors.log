@@ -1,0 +1,2186 @@
+[
+  {
+    "timestamp": "2025-12-15T13:56:09.457865",
+    "image_path": "aadharfront_images/3.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:13.193002",
+    "image_path": "aadharfront_images/1_4.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:17.715587",
+    "image_path": "aadharfront_images/6.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:23.987470",
+    "image_path": "aadharfront_images/2_6.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:27.027554",
+    "image_path": "aadharfront_images/2_2.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:30.539607",
+    "image_path": "aadharfront_images/2.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:33.315290",
+    "image_path": "aadharfront_images/2_4.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:37.391382",
+    "image_path": "aadharfront_images/0_1.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:41.289405",
+    "image_path": "aadharfront_images/19.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:44.705788",
+    "image_path": "aadharfront_images/3_3.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:49.212720",
+    "image_path": "aadharfront_images/3_2.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:53.829324",
+    "image_path": "aadharfront_images/15.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:56:58.037154",
+    "image_path": "aadharfront_images/0_4.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:03.423205",
+    "image_path": "aadharfront_images/4.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1932. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:09.992041",
+    "image_path": "aadharfront_images/1_7.png",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:15.786841",
+    "image_path": "aadharfront_images/8.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:19.492979",
+    "image_path": "aadharfront_images/10.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1679. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:22.168006",
+    "image_path": "aadharfront_images/2_3.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:26.910171",
+    "image_path": "aadharfront_images/1_2.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:29.302014",
+    "image_path": "aadharfront_images/0_3.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:32.942038",
+    "image_path": "aadharfront_images/1_3.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:35.604109",
+    "image_path": "aadharfront_images/0_5.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:37.786964",
+    "image_path": "aadharfront_images/3_5.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:39.596070",
+    "image_path": "aadharfront_images/12.jpg",
+    "doc_type": "aadhaar_front",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:44.053830",
+    "image_path": "aadharback_images/10003_jpg.rf.6fdac4fa1b869711533c8c30602f8c01 (Copy 2).jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:46.223018",
+    "image_path": "aadharback_images/10100_jpg.rf.95a9d910e19459061d486a01c9e191e6.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:49.135345",
+    "image_path": "aadharback_images/10125_jpg.rf.9d7b04349dd54f1ebcfbdeca3f7801e8.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:51.954559",
+    "image_path": "aadharback_images/10119_jpg.rf.885eb44ba53e69d596ce34b619e2a479.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:54.271157",
+    "image_path": "aadharback_images/10108_jpg.rf.14ebae4ff737abb26d3f03628534db1e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:56.754774",
+    "image_path": "aadharback_images/10163_jpg.rf.4598c719814d6ed76fcf83b40a022158.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:57:59.358926",
+    "image_path": "aadharback_images/10003_jpg.rf.6fdac4fa1b869711533c8c30602f8c01 (Copy).jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:02.048547",
+    "image_path": "aadharback_images/10069_jpg.rf.b9981b49cb390c217bdab9cabb7b4c10.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:04.197646",
+    "image_path": "aadharback_images/10048_jpg.rf.585beb46490b429bee1333be893b361e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:11.339578",
+    "image_path": "aadharback_images/10121_jpg.rf.de1cdcabce09d21a0f75c38bc7a08a4a.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:15.398473",
+    "image_path": "aadharback_images/10115_jpg.rf.0dbe8ecb0b3e7cc967535604c3f5e6cf.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:18.770917",
+    "image_path": "aadharback_images/10080_jpg.rf.fcc31a7f862de960e33de746bbd5ab74.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:21.483720",
+    "image_path": "aadharback_images/10037_jpg.rf.309fc1b4b64b2a2729d3f92c0e7dc7d6.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 1020. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:23.559292",
+    "image_path": "aadharback_images/10034_jpg.rf.12b770ab3ccf18a1e8a5b192f3bbf7d5.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:26.246002",
+    "image_path": "aadharback_images/10156_jpg.rf.5b18ab1c6c821fd02297ce7d08718abd.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "This request requires more credits, or fewer max_tokens. You requested up to 2000 tokens, but can only afford 886. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:43.226863",
+    "image_path": "aadharback_images/10123_jpg.rf.c5804ceb287e548b33a3a439a5d9eca0.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:43.630962",
+    "image_path": "aadharback_images/10120_jpg.rf.722b5143fb2446ed8a0748f5a704be1e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:44.363618",
+    "image_path": "aadharback_images/10122_jpg.rf.0477d9cb153d5f5566e6ec9a090d80a5.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:44.848319",
+    "image_path": "aadharback_images/10097_jpg.rf.1af6bf50822ea2ee0ce8288d5ea26c73.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:45.320124",
+    "image_path": "aadharback_images/10029_jpg.rf.2a2fb717901fb56a99312d0948f598a3.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:45.695523",
+    "image_path": "aadharback_images/10076_jpg.rf.31b6451c24831bf92b297e7ee024c94b.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:46.211125",
+    "image_path": "aadharback_images/10075_jpg.rf.1947dcfaeb787618f167ecfac62ffb9c.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:46.643202",
+    "image_path": "aadharback_images/10162_jpg.rf.51439374faaab51ed1429a5e0bfa0289.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:47.197500",
+    "image_path": "aadharback_images/10071_jpg.rf.7905495ffc30a3d5c9f108c5caab488b.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:47.631853",
+    "image_path": "aadharback_images/10096_jpg.rf.9c30e52757edf6c81f215cb251b9b24e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:48.399678",
+    "image_path": "aadharback_images/10003_jpg.rf.6fdac4fa1b869711533c8c30602f8c01.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:48.787553",
+    "image_path": "aadharback_images/10042_jpg.rf.19636053e714e0dde0477ca0bc8a2ab4.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:49.349058",
+    "image_path": "aadharback_images/10109_jpg.rf.70455922b602140b854492bf3a56b0ff.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:49.796965",
+    "image_path": "aadharback_images/10110_jpg.rf.4e05c58c355fc44c403bacf278211aa3.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:50.277688",
+    "image_path": "aadharback_images/10067_jpg.rf.dd242baa06b7370a17f6fe454c713ae3.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:50.639363",
+    "image_path": "aadharback_images/10044_jpg.rf.2c25295015e075c3af7a549e28a21b7d.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:51.177173",
+    "image_path": "aadharback_images/10049_jpg.rf.02be7a6fa0e98f16dc511ad19ac04b6a.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:51.635536",
+    "image_path": "aadharback_images/10159_jpg.rf.99ac0f2c7693a8617157a7410f77b477.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:52.145748",
+    "image_path": "aadharback_images/10124_jpg.rf.cb8d0c021ff2cd655535246f533a5018.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:52.600091",
+    "image_path": "aadharback_images/10083_jpg.rf.3797d42502fde114555d7e622cc4f70a.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:53.074567",
+    "image_path": "aadharback_images/10068_jpg.rf.d90537e0e356f7105439eb79e1bea939.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:53.977895",
+    "image_path": "aadharback_images/10118_jpg.rf.ab40fa1a50aa5454cd1f4e28fa2bb7eb.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:54.668519",
+    "image_path": "aadharback_images/10078_jpg.rf.760ee0c94374794f53686d9c6a8a2a1a.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:55.076269",
+    "image_path": "aadharback_images/10117_jpg.rf.35a844cfd03e36d8ebd0b63256b9363c.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:55.558207",
+    "image_path": "aadharback_images/10098_jpg.rf.6b53312dd7aadb2d6f4b7c073f4debcb.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:56.003456",
+    "image_path": "aadharback_images/10086_jpg.rf.43fb94b81ff9c3be22e3b86273df88b1.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:56.402211",
+    "image_path": "aadharback_images/10095_jpg.rf.46f34089393f9c5148683fc1906396f3.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:56.898098",
+    "image_path": "aadharback_images/10073_jpg.rf.85a0c25b3384cb3ca1d09eda6f704aab.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:57.316754",
+    "image_path": "aadharback_images/10065_jpg.rf.296cdeb4c61e3f4dfbe3912befc9e73e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:58.159408",
+    "image_path": "aadharback_images/10011_jpg.rf.0e26eb710168c062ff32a26ae40674dd.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:58.609414",
+    "image_path": "aadharback_images/10128_jpg.rf.4a65c65ded1128fe62623703e0fa8c9e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:59.118765",
+    "image_path": "aadharback_images/10046_jpg.rf.76c1bd68cf0f9a41a49c866e3c898db7 (Copy).jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:58:59.732552",
+    "image_path": "aadharback_images/10046_jpg.rf.76c1bd68cf0f9a41a49c866e3c898db7.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:00.163152",
+    "image_path": "aadharback_images/10003_jpg.rf.6fdac4fa1b869711533c8c30602f8c01 (Copy 3).jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:00.594311",
+    "image_path": "aadharback_images/10130_jpg.rf.9a9d104cab3d29b3606a1d351e6b5d3e.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:00.988937",
+    "image_path": "aadharback_images/10134_jpg.rf.428039c93073db0e92660c0a964a4979.jpg",
+    "doc_type": "aadhar_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:01.518532",
+    "image_path": "pan_images/1b9d12cd-58d4d29e95de9d7a73afeb64_pan_jpg.rf.58030f77665e1ef3f406bf7c3bb528bf.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:01.915557",
+    "image_path": "pan_images/9d2c5234-58d51a95620db9b62c3911e7_pan_jpg.rf.c785aea657e56ae635642dfeaf20e4dd.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:02.906621",
+    "image_path": "pan_images/7c50d721-583c62d7cf2db44523dd3d85_pan_page-1_jpg.rf.e50e8d32d4f1663822a8eb8c89d279bb.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:03.926190",
+    "image_path": "pan_images/94a87c91-585ba6cfd9d6c87648f56f00_pan_Sign_page-1_jpg.rf.c6809c9c3bb02eb72eaf73108705482d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:04.319382",
+    "image_path": "pan_images/263fee1d-photo_4_2023-07-14_15-47-40_jpg.rf.921dcb205ecff2d0860ba76a7f1d0f7f.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:05.178117",
+    "image_path": "pan_images/1f7868d9-58d67627dd39f3ad282f1419_pan_Sign_page-1_jpg.rf.fd23abedf64a745240a4aca76e993134.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:05.711058",
+    "image_path": "pan_images/3a865ef6-cek23f_jpg.rf.0280c5907dff206490f7d94ce471ed4d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:06.467268",
+    "image_path": "pan_images/98d8207b-imgtopdf_generated_2508201310016_page-23_jpg.rf.51afe9264c1589cb4fd6b1fdfd9f2715.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:06.972337",
+    "image_path": "pan_images/8cafb6e2-photo_9_2023-07-14_15-43-32_jpg.rf.0ae3165866583b98c10f5d70d31d3818.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:08.203498",
+    "image_path": "pan_images/56b4e58c-imgtopdf_generated_2508201303047_page-131_jpg.rf.06f64c1ba883d33b6022272578218832.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:09.566639",
+    "image_path": "pan_images/2bac7c28-imgtopdf_generated_2508201303047_page-139_jpg.rf.4b8c0edc0ac9c63fd3a5bfb9f0597b06.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:10.467898",
+    "image_path": "pan_images/98d48c7b-58c0ee02367dd5b167225f9c_pan_page-1_jpg.rf.f53f8c772675b0fd412f0b681ba0ef63.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:10.866437",
+    "image_path": "pan_images/5f97866a-photo_3_2023-07-14_15-45-57_jpg.rf.5887bba44d5c9077fec251ad33a82e57.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:11.227746",
+    "image_path": "pan_images/9dd69e2b-5899cee3d38f27272e30792a_pan_jpg.rf.19be5e6aaf4ad0dec9ce6c9a90c47de9.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:11.802305",
+    "image_path": "pan_images/2ec48ca3-589ee4896ab9412037fadf81_pan_jpg.rf.9db0dae217b5cffa6c43ec2bc2ddccbf.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:12.633014",
+    "image_path": "pan_images/1c941efe-imgtopdf_generated_2508201303047_page-40_jpg.rf.1e255a4550cf2cec5590edcc21c473e9.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:13.096382",
+    "image_path": "pan_images/8c50afd0-58d4d1f095de9d7a73afeb5f_pan_jpg.rf.e649473301186bf46cdbd65312f00e6b.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:13.629193",
+    "image_path": "pan_images/9f98d3f3-q9kuc_jpg.rf.fd14d5a4d40ac0b15b7224ab0e0600d2.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:14.405505",
+    "image_path": "pan_images/4b53af6e-imgtopdf_generated_2508201303047_page-118_jpg.rf.bf8bd21cc35c9d9ad1127ba8dca81479.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:15.752071",
+    "image_path": "pan_images/4aaed8f9-imgtopdf_generated_2508201303047_page-154_jpg.rf.b6f1b8f9741ed6550e538b27f7bdd43e.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:16.277385",
+    "image_path": "pan_images/0c870ea1-hpvfyf_jpg.rf.499021bfc949d3d59af873fdb8c5c3a5.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:16.741933",
+    "image_path": "pan_images/19cf2eb4-us24q_jpg.rf.4371a81ff5250a34b7dcbb01514d4bd3.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:17.200427",
+    "image_path": "pan_images/3f14c2f8-5874b9f6985fe65d4d1062c5_pan_jpg.rf.abefb4bfd93f0c65e41d5413ded09b57.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:17.757283",
+    "image_path": "pan_images/48e3a1c2-imgtopdf_generated_2508201303047_page-78_jpg.rf.8a72cbffc9ccdd8131273614f0fe255c.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:18.187983",
+    "image_path": "pan_images/1e27ba3d-58cd3a7114d33522400c2a6a_pan_jpg.rf.8fbe27379dcced85691beacf9261722b.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:18.626569",
+    "image_path": "pan_images/4a667dfa-58510753edbbe4d061a2a651_pan_jpg.rf.c5af64094221a63d230b0578b3d52645.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:19.463209",
+    "image_path": "pan_images/83ea13b9-imgtopdf_generated_2208201757059_page-97_jpg.rf.e31e4660c700a9aa1f6e264fd0919060.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:20.115003",
+    "image_path": "pan_images/306a3f00-dy9ci_jpg.rf.7121e22160e77c06d734134d22df9539.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:20.656694",
+    "image_path": "pan_images/24f4c84d-5879f7993856e43677c5473c_pan_page-1_jpg.rf.42a94f8f3af0feca5f7a3590e244d1a7.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:21.135596",
+    "image_path": "pan_images/18e0b2ab-58557f4468de6f341b03752d_pan_jpg.rf.28c97fb01a822d500a4fb37d7daa89ed.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:21.626792",
+    "image_path": "pan_images/7e6ac347-imgtopdf_generated_2508201310016_page-159_jpg.rf.11e6cc1b87d4df0c15209dcc85f12dd8.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:22.110485",
+    "image_path": "pan_images/55e96a78-58cf8f8648fce34068f42b67_pan_page-1_jpg.rf.b904d830f8920020aef841a10a7b230c.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:22.636369",
+    "image_path": "pan_images/5dc388a9-imgtopdf_generated_2508201310016_page-156_jpg.rf.bcef43f41685ec37a0e9fb181515ee43.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:23.050158",
+    "image_path": "pan_images/9fa15b27-58d26e161d37cb8c7761914f_pan_page-1_jpg.rf.62d42d2c43c5414385146a7d77c5597d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:23.653911",
+    "image_path": "pan_images/60ee5df6-5845904cd1687aa37c34142b_pan_page-1_jpg.rf.f267bb846f3b3f8e22aa078ebc4d207a.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:24.110934",
+    "image_path": "pan_images/6d84dd0c-588c7e21b3e392fc2453fe47_pan_Sign_page-1_jpg.rf.20d1e6c8e1fad725c96b797ac88723f3.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:25.341554",
+    "image_path": "pan_images/2b562656-imgtopdf_generated_2508201310016_page-12_jpg.rf.510ec13da2fa82cfcb962cede1283d0d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:25.998361",
+    "image_path": "pan_images/32fc3ceb-imgtopdf_generated_2508201303047_page-45_jpg.rf.90f8002f55a283ce57ca07e1609d4c81.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:26.393903",
+    "image_path": "pan_images/1d63a3cb-7r8sx_jpg.rf.d6efa5e7af524a2849ec6f8a457780cb.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:27.045681",
+    "image_path": "pan_images/0d3022e0-imgtopdf_generated_2508201310016_page-135_jpg.rf.463c6e41b574cb8060e0913082bded76.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:27.409362",
+    "image_path": "pan_images/39ae37f3-photo_607-06-2022_13-19-27_thumb_jpg.rf.930f68bf0e60d776a152f0ca0a10c0a1.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:28.000236",
+    "image_path": "pan_images/7bbec7d3-imgtopdf_generated_2208201756030_page-100_jpg.rf.66198199e77e7c16769f50d70a9f27d1.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:28.473725",
+    "image_path": "pan_images/4d4924a7-583d1f04754c0f134781a450_pan_Sign_page-1_jpg.rf.dc30be1b81e2fff5814aa2a1481a0390.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:28.987461",
+    "image_path": "pan_images/5a6dc3b4-589d7f31df0f3efd50f2e781_pan_jpg.rf.5c79bc7dcb859740fd7afd9d543c2855.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:29.482052",
+    "image_path": "pan_images/9de46fd6-photo_2_2023-07-14_15-43-32_jpg.rf.d9d15c49f982866fac79c1177114b7cf.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:29.900435",
+    "image_path": "pan_images/35cadaf2-58245899cb9e2aca4d85b503_pan_jpg.rf.0401194b2f373771cf1d34eb61420059.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:30.343146",
+    "image_path": "pan_images/1f55a819-58c8f6a9c801b8a8196083ea_pan_jpg.rf.562ace74139298c1cb9dc0e7db71592b.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:31.122402",
+    "image_path": "pan_images/60f612d7-imgtopdf_generated_2508201310016_page-198_jpg.rf.b280df6e5edf31747c09f598e8bdba70.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:31.684176",
+    "image_path": "pan_images/1b6d3a29-imgtopdf_generated_2508201303047_page-177_jpg.rf.f2b4c173dce311006665032442553c11.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:32.242684",
+    "image_path": "pan_images/2e9a2562-58d4cfdc95de9d7a73afeb4d_pan_jpg.rf.3c2e19707b091464b7f391324d21a6ed.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:32.746373",
+    "image_path": "pan_images/79a26302-5871e0227338bb0821fa34f3_pan_page-1_jpg.rf.23c0fc85d4bb07ac086e78e112e9b78f.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:33.139921",
+    "image_path": "pan_images/78febeda-photo_7_2023-07-14_15-55-24_jpg.rf.4397cef2829a9ff033676e001a5d2193.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:33.881332",
+    "image_path": "pan_images/6c9c872f-imgtopdf_generated_2208201756030_page-20_jpg.rf.42351e93c36bdb92f4b454f50809f570.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:35.461847",
+    "image_path": "pan_images/3eaf0c94-imgtopdf_generated_2508201303047_page-4_jpg.rf.8609b6b77292cdf255f720b8f85160a7.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:36.037061",
+    "image_path": "pan_images/1eb69d5b-58537a14094cd41e02017a37_pan_jpg.rf.82fac41264db539417be084eeb87511c.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:36.692568",
+    "image_path": "pan_images/5c79ba67-imgtopdf_generated_2508201310016_page-158_jpg.rf.1f7840a096bcd87fcb781ea5bc7375b8.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:37.097289",
+    "image_path": "pan_images/9e496c93-58cf4b83cda483382b7d4dec_pan_jpg.rf.d54b0c6c73e99ef3a543e8ef409d40b5.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:37.497458",
+    "image_path": "pan_images/0cd16565-photo_2_2023-07-14_15-55-24_jpg.rf.ce8c567a3e2c3d6d6d2c1c2390e67269.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:38.116831",
+    "image_path": "pan_images/42ca99fa-photo_12_2023-07-14_11-09-15_jpg.rf.c665c9f5ca039aa203f7ce7a209fb94d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:38.737210",
+    "image_path": "pan_images/36d3ee91-58cfe61242e00c4f07edbc87_pan_Sign_page-1_jpg.rf.142dc230a930d88db3260f17f01bf63f.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:40.115638",
+    "image_path": "pan_images/4ff8d83b-imgtopdf_generated_2508201303047_page-52_jpg.rf.1333f903fd25b580974b6e752d981622.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:40.747212",
+    "image_path": "pan_images/3d45b1e8-imgtopdf_generated_2508201303047_page-190_jpg.rf.054584008d19105d694fbe814a1fc9f8.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:41.140741",
+    "image_path": "pan_images/8d4ee038-photo_7_2023-07-14_11-09-35_jpg.rf.d27884997ba6a6e4bac2ab83d44028b6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:41.861002",
+    "image_path": "pan_images/48b28baf-imgtopdf_generated_2508201303047_page-57_jpg.rf.2d29258d35f85a8516428164071c18d4.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:42.668430",
+    "image_path": "pan_images/9cd6ec73-imgtopdf_generated_2508201303047_page-43_jpg.rf.9c0c94209682385c0c980577f7fbcdc4.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:43.795579",
+    "image_path": "pan_images/4fac889d-imgtopdf_generated_2208201757059_page-45_jpg.rf.00dad5ca12a958d1d308940f99a81275.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:44.245559",
+    "image_path": "pan_images/8fe1985b-58302b4e63dfa15927c524ff_pan_jpg.rf.4f0789ff4ed6325d2eb770af63aafd34.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:44.584953",
+    "image_path": "pan_images/56ceff1f-photo_823-12-2022_16-06-36_thumb_jpg.rf.ef0b5d007bb1eb43162494aef57d3445.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:44.985872",
+    "image_path": "pan_images/9c293ff0-58899d70a39ecac15e564a0c_pan_jpg.rf.63d29a5e20a6cccc0276f109a6c7a0c7.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:45.765059",
+    "image_path": "pan_images/2e4a958b-imgtopdf_generated_2508201303047_page-97_jpg.rf.f5c3411c1f19f27a048cb96ee3f97952.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:46.161044",
+    "image_path": "pan_images/0cf31073-photo_5_2023-07-14_15-42-44_jpg.rf.f1ab35fe33ee663f4a48d01c7ab155e6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:46.748705",
+    "image_path": "pan_images/5b85e44d-58c7829705ba3168037e06e0_pan_Sign_page-1_jpg.rf.a2980aa89666f601c843ffed8b7bb7b6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:47.211410",
+    "image_path": "pan_images/0c1db974-58270f9d1c0e0077420b7740_pan_page-1_jpg.rf.9bea3e6f7b4628e173d8ab74fb02985a.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:47.683374",
+    "image_path": "pan_images/5e38eae4-582fe6dd8961dabf0a7ce765_pan_jpg.rf.2ba28b7945a64bc1326e150653db31e6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:48.876410",
+    "image_path": "pan_images/89cdc3b9-imgtopdf_generated_2508201303047_page-134_jpg.rf.f2fac1ff383a1f8d3bc66946d493b52f.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:49.268789",
+    "image_path": "pan_images/29d7563f-587749a4fad571fb7b4e4fbc_pan_jpg.rf.b97edec72b590b9689d96067fa69aef5.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:49.975062",
+    "image_path": "pan_images/88d2848b-imgtopdf_generated_2508201310016_page-132_jpg.rf.f707a42674494b203c41837a6cc15148.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:50.356152",
+    "image_path": "pan_images/47d3ccf5-photo_5_2023-07-14_15-57-57_jpg.rf.7440dd17fd0e06a0a90e189a6f5c486a.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:51.089778",
+    "image_path": "pan_images/238b95ae-photo_6_2023-07-14_15-51-46_jpg.rf.b3a017e00abc86f366e8db5ae8397fa1.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:51.541372",
+    "image_path": "pan_images/03fc1639-photo_10_2023-07-14_15-49-37_jpg.rf.cc03bb23177dcde75af70a7bbab20c3d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:52.690283",
+    "image_path": "pan_images/1d6642fc-58c903863ad737a81df739b8_pan_page-1_jpg.rf.735f3a2660f3e2d4ca589d14f857da9e.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:53.143956",
+    "image_path": "pan_images/10cf9568-589028c58188a14f5da5f738_pan_jpg.rf.693c361f3fccbd0e8e96219ceb77cfd6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:54.205362",
+    "image_path": "pan_images/6b3c2164-imgtopdf_generated_2508201310016_page-87_jpg.rf.caada2e04d526d3879e0ec17b6296486.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:55.084164",
+    "image_path": "pan_images/59a974b3-imgtopdf_generated_2208201757059_page-25_jpg.rf.380f1955f761c5f97a06019e8662bdb5.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:55.815857",
+    "image_path": "pan_images/74d85c84-imgtopdf_generated_2508201310016_page-55_jpg.rf.e83922d18cbd5f78aa1a419a2c5b67b1.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:56.366049",
+    "image_path": "pan_images/96d5bb8c-586bad013b52f40d046b9ace_pan_jpg.rf.fed126c1f662527dee2697c6a88395b7.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:56.826405",
+    "image_path": "pan_images/48dd35dd-photo_1_2023-07-14_11-03-54_jpg.rf.d885f084fb2a07eacccaebac19b4d82a.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:57.270221",
+    "image_path": "pan_images/7ab46ea0-photo_3_2023-07-14_15-52-06_jpg.rf.017dddbf20db437ca61e711eeb4f3c90.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:57.717316",
+    "image_path": "pan_images/8eff84f2-photo_8_2023-07-14_11-09-15_jpg.rf.8f12081d7e58d89a253a0ebdc2ae0acb.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:58.167834",
+    "image_path": "pan_images/8e2b1707-5888f1afa39ecac15e5649e7_pan_jpg.rf.68af1c5e1457dd9be7fe18526dd3fba1.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:58.635155",
+    "image_path": "pan_images/5ea4460d-photo_913-07-2023_14-14-27_jpg.rf.315db1e97c3f6c11ccb55fbe34418b15.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T13:59:59.605600",
+    "image_path": "pan_images/53ce3c30-imgtopdf_generated_2208201756030_page-97_jpg.rf.fd27181e9743cd93ac926a523b7a6bc2.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:00.208547",
+    "image_path": "pan_images/2faebcb1-imgtopdf_generated_2508201310016_page-35_jpg.rf.5962d9c9062cae4b0ffbeef663d372d3.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:00.611528",
+    "image_path": "pan_images/69d35188-582ae7bb1adb4fea53776457_pan_Sign_page-1_jpg.rf.748361da20603fcba164326d1bf9b460.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:01.032471",
+    "image_path": "pan_images/1cb5e754-photo_1_2023-07-14_15-45-35_jpg.rf.094c3a66adf10fa286e19f1ade2997f3.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:01.426358",
+    "image_path": "pan_images/22a2692c-586f3898bb011bd745f1f9d0_pan_jpg.rf.6a1c89e4d6fcc9ec8ffae54019e86ac0.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:01.970807",
+    "image_path": "pan_images/70c2ddac-imgtopdf_generated_2508201310016_page-111_jpg.rf.7036833c1dfd29b88d53dfa695ba30ca.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:02.409644",
+    "image_path": "pan_images/81c40591-photo_7_2023-07-14_15-55-48_jpg.rf.efc5d4004e1cce30129d8594eb0dcd47.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:03.141238",
+    "image_path": "pan_images/4a79b9fc-photo_407-06-2022_09-23-59_thumb_2_jpg.rf.191dc1c31559f14f4d68d8e31f218341.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:04.008771",
+    "image_path": "pan_images/8fc7f52c-imgtopdf_generated_2508201310016_page-136_jpg.rf.5378da966cac8ec65cf5e1c08b8e0c64.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:04.445656",
+    "image_path": "pan_images/6fd61be9-on131_jpg.rf.f1a701b6e2a31bb0537397adc114d9de.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:04.855469",
+    "image_path": "pan_images/2c7da1ad-585180c52066a03d0fe894e7_pan_jpg.rf.eff393ccf97f960407294ddbbf8be58d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:05.353280",
+    "image_path": "pan_images/0ecfe045-imgtopdf_generated_2208201756030_page-21_jpg.rf.a497e794dc48a7de2179ddd1df2a3593.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:05.885226",
+    "image_path": "pan_images/1c0d3327-584a67a36e5aa0a8259044a5_proof_pdf_page-4_jpg.rf.872964efdf93c8db20858e8c9af8d3f7.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:06.442953",
+    "image_path": "pan_images/11b04841-imgtopdf_generated_2508201303047_page-187_jpg.rf.a585c502b52634191f280c57733c07f3.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:06.825595",
+    "image_path": "pan_images/9a18406e-photo_1_2023-07-14_15-46-19_jpg.rf.458fa5638755aa50e290134f65f3a863.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:07.548322",
+    "image_path": "pan_images/003bad48-58ca2474a0b8b50a0499d5a8_pan_jpg.rf.8f128332404e42f5dd6f91223eda314b.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:08.222442",
+    "image_path": "pan_images/2e2d68d3-imgtopdf_generated_2508201303047_page-29_jpg.rf.3f506dcd9f28a1af9dcf1a15aa15633d.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:08.699593",
+    "image_path": "pan_images/085cb824-586e72b04f09b0ec2337a9cf_pan_page-1_jpg.rf.bbad02e00b7fb3d62b64e998ddc407b6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:09.142067",
+    "image_path": "pan_images/161ad4db-58c8248e1bb15acd5e83be62_pan_jpg.rf.dec12eee8ce7a063bf490066085b3c4b.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:09.591036",
+    "image_path": "pan_images/2d437aa3-5873bc1b831b54ff05c8f6bb_pan_jpg.rf.a218f2e10023b3d34e3799ec0d73ffd4.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:11.568747",
+    "image_path": "pan_images/91c01634-750t_jpg.rf.9fe7cab456c6437d93c88c65ed53effd.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:12.893124",
+    "image_path": "pan_images/0085aec6-imgtopdf_generated_2508201310016_page-32_jpg.rf.9131a8daefc3010a6d64ead4423365c6.jpg",
+    "doc_type": "pan",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:13.387647",
+    "image_path": "passportfront_images/16.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:13.865695",
+    "image_path": "passportfront_images/5.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:14.298626",
+    "image_path": "passportfront_images/1_7.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:14.750222",
+    "image_path": "passportfront_images/2_5.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:15.130476",
+    "image_path": "passportfront_images/3_4.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:15.612876",
+    "image_path": "passportfront_images/18.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:16.072201",
+    "image_path": "passportfront_images/20.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:17.036785",
+    "image_path": "passportfront_images/0_6.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:17.450719",
+    "image_path": "passportfront_images/2_1.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:17.870570",
+    "image_path": "passportfront_images/13.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:19.079915",
+    "image_path": "passportfront_images/1_6.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:19.609903",
+    "image_path": "passportfront_images/9.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:19.993503",
+    "image_path": "passportfront_images/24.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:20.373125",
+    "image_path": "passportfront_images/1.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:20.934017",
+    "image_path": "passportfront_images/3_1.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:21.573415",
+    "image_path": "passportfront_images/1_1.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:22.013352",
+    "image_path": "passportfront_images/7.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:22.481320",
+    "image_path": "passportfront_images/17.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:22.975250",
+    "image_path": "passportfront_images/0_2.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:23.512663",
+    "image_path": "passportfront_images/3_6.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:24.013762",
+    "image_path": "passportfront_images/2_10.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:24.416195",
+    "image_path": "passportfront_images/14.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:24.886699",
+    "image_path": "passportfront_images/1_5.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:25.319663",
+    "image_path": "passportfront_images/21.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:25.754786",
+    "image_path": "passportfront_images/3_7.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:26.183566",
+    "image_path": "passportfront_images/11.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:26.645282",
+    "image_path": "passportfront_images/22.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:27.745411",
+    "image_path": "passportfront_images/3.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:28.129983",
+    "image_path": "passportfront_images/1_4.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:28.610022",
+    "image_path": "passportfront_images/25.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:29.123855",
+    "image_path": "passportfront_images/2_7.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:29.999848",
+    "image_path": "passportfront_images/6.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:31.226188",
+    "image_path": "passportfront_images/2_6.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:31.956619",
+    "image_path": "passportfront_images/2_2.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:33.501567",
+    "image_path": "passportfront_images/2.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:34.382822",
+    "image_path": "passportfront_images/2_4.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:35.418768",
+    "image_path": "passportfront_images/0_1.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:36.255078",
+    "image_path": "passportfront_images/0_7.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:37.136667",
+    "image_path": "passportfront_images/19.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:37.587200",
+    "image_path": "passportfront_images/3_3.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:38.035063",
+    "image_path": "passportfront_images/3_2.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:38.458704",
+    "image_path": "passportfront_images/15.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:38.896086",
+    "image_path": "passportfront_images/0_4.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:39.291021",
+    "image_path": "passportfront_images/4.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:39.682653",
+    "image_path": "passportfront_images/8.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:40.119395",
+    "image_path": "passportfront_images/10.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:40.710527",
+    "image_path": "passportfront_images/2_3.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:41.403038",
+    "image_path": "passportfront_images/1_2.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:42.099879",
+    "image_path": "passportfront_images/0_3.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:42.552677",
+    "image_path": "passportfront_images/23.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:43.035955",
+    "image_path": "passportfront_images/1_3.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:43.534972",
+    "image_path": "passportfront_images/0_5.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:43.961074",
+    "image_path": "passportfront_images/3_5.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:44.377151",
+    "image_path": "passportfront_images/12.jpg",
+    "doc_type": "passport_front",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:45.789780",
+    "image_path": "passportback_images/Pasted image (2).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:46.595244",
+    "image_path": "passportback_images/Pasted image (31).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:47.996808",
+    "image_path": "passportback_images/Pasted image (29).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:48.759797",
+    "image_path": "passportback_images/Pasted image (8).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:50.820774",
+    "image_path": "passportback_images/Pasted image (6).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:51.470697",
+    "image_path": "passportback_images/Pasted image (22).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:53.363022",
+    "image_path": "passportback_images/Pasted image (20).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:54.371684",
+    "image_path": "passportback_images/Pasted image.png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:55.375761",
+    "image_path": "passportback_images/Pasted image (28).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:56.044579",
+    "image_path": "passportback_images/Pasted image (13).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:58.412789",
+    "image_path": "passportback_images/Pasted image (21).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:00:59.431449",
+    "image_path": "passportback_images/Pasted image (23).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:00.531155",
+    "image_path": "passportback_images/Pasted image (7).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:01.084742",
+    "image_path": "passportback_images/Pasted image (18).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:02.325551",
+    "image_path": "passportback_images/Pasted image (10).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:03.422832",
+    "image_path": "passportback_images/Pasted image (25).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:05.684686",
+    "image_path": "passportback_images/Pasted image (19).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:06.507779",
+    "image_path": "passportback_images/Pasted image (17).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:07.908366",
+    "image_path": "passportback_images/Pasted image (12).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:08.859274",
+    "image_path": "passportback_images/Pasted image (4).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:09.606316",
+    "image_path": "passportback_images/Pasted image (15).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:10.479211",
+    "image_path": "passportback_images/Pasted image (16).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:11.569167",
+    "image_path": "passportback_images/Pasted image (5).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:12.127841",
+    "image_path": "passportback_images/Pasted image (3).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:13.380313",
+    "image_path": "passportback_images/Pasted image (24).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:14.618303",
+    "image_path": "passportback_images/Pasted image (14).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:15.257607",
+    "image_path": "passportback_images/Pasted image (27).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:18.203359",
+    "image_path": "passportback_images/Pasted image (11).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:19.042407",
+    "image_path": "passportback_images/Pasted image (30).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:19.998546",
+    "image_path": "passportback_images/Pasted image (9).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  },
+  {
+    "timestamp": "2025-12-15T14:01:24.735182",
+    "image_path": "passportback_images/Pasted image (26).png",
+    "doc_type": "passport_back",
+    "error_type": "ExtractionError",
+    "error_message": "Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits",
+    "retry_count": 2
+  }
+]
